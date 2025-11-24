@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Account Entry Form</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="form-container">
+
+    <div class="form-header">
+        <img src="https://res.cloudinary.com/dimmzhivr/image/upload/e_background_removal/f_png/v1751229926/crpto_logo_c7rvk2.jpg" alt="Logo" class="logo">
+        <h2>Account Entry Form</h2>
+        <p>kindly go through this form and fill in the information below</p>
+    </div>
+
+    <form id="entryform"
+      action="https://formspree.io/f/xwpzeljo"
+
+      method="POST"
+      enctype="multipart/form-data">
+      <input type="hidden" name="_redirect" value="style.html">
+      <div class="input-group">
+        <label>Full Name</label>
+        <input type="text" id="fullname" name="fullname" required>
+    </div>
+    
+    <div class="input-group">
+        <label>Email Address</label>
+        <input type="email" id="email" name="email" required>
+    </div>
+    
+    <div class="input-group">
+        <label>Phone Number</label>
+        <input type="tel" id="phone" name="phone" required>
+    </div>
+    
+    <div class="input-group">
+        <label>Date of Birth</label>
+        <input type="date" id="dob" name="dob" required>
+    </div>
+    
+    
+
+        <div class="input-group">
+            <label>Referral Code (optional)</label>
+            <input type="text" id="referral">
+        </div>
+
+       
+
+        <div class="input-group">
+            <label>Country of Residence</label>
+            <input type="text" id="country" required>
+        </div>
+
+        <div class="input-group">
+            <label>Gender (optional)</label>
+            <select id="gender">
+                <option value="">Select</option>
+                <option>Male</option>
+                <option>Female</option>
+                <option>Prefer not to say</option>
+            </select>
+        </div>
+
+<!-- Amount -->
+<!-- Fixed Amount Display -->
+<div class="input-group">
+    <label>Amount: $3500</label>
+    <p>
+        <strong>Note:</strong>This fee is a fixed verification and account onboarding charge.
+
+    </p>
+</div>
+
+<!-- Company Bitcoin Address (Copyable) -->
+<div class="input-group">
+    <label>Company Bitcoin Address</label>
+    <div style="display: flex; gap: 10px;">
+        <input type="text" id="btcAddress" value="bc1qzs76me9rt2tq5xxthjcluld3ywyj6xjgj69yft" readonly>
+        <button type="button" id="copyBTC" style="padding: 10px 15px; border-radius: 8px; border: none; cursor: pointer;">
+            Copy
+        </button>
+    </div>
+</div>
+
+
+<!-- Transaction ID -->
+<div class="input-group">
+    <label>Transaction Hash</label>
+    <input type="text" id="transactionHash" placeholder="Enter transaction Hash" required>
+</div>
+
+
+<p>
+        <strong>Note:</strong>This fee is a fixed verification and account onboarding charge.
+
+    </p>
+
+        <div class="checkbox-group">
+            <input type="checkbox" id="terms" required>
+            <label for="terms">I agree to the Terms & Conditions</label>
+        </div>
+
+        <button type="submit" class="submit-btn">Submit</button>
+
+    </form>
+</div>
+
+<script>
+document.getElementById("entryForm").addEventListener("submit", function(e) {
+    e.preventDefault();
+    window.location.href = "style.html";
+});
+</script>
+
+<SCript src="script.js"></SCript>
+
+</body>
+</html>
